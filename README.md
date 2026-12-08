@@ -172,17 +172,8 @@ A Python-based development project.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yashxcode91&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yashxcode91&layout=compact&theme=transparent&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=yashxcode91&theme=transparent&hide_border=true)
-
----
-
-## 📈 Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=yashxcode91&theme=github-compact&hide_border=true&area=true)
 
 ---
 
