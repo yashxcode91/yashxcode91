@@ -171,14 +171,7 @@ A Python-based development project.
 ---
 
 ## 📊 GitHub Statistics
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/yashxcode91/yashxcode91/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/yashxcode91/yashxcode91/output/github-snake.svg" />
-  <img alt="github contribution snake"
-    src="https://raw.githubusercontent.com/yashxcode91/yashxcode91/output/github-snake.svg" />
-</picture>
+
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=yashxcode91&theme=transparent&hide_border=true)
 
