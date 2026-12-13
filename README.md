@@ -1,4 +1,4 @@
-# Yash Rai
+# Yash Wardhan Rai
 
 ### Full-Stack Developer · AI/ML Enthusiast · Problem Solver
 
