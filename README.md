@@ -1,6 +1,6 @@
 # Yash Wardhan Rai
 
-### Full-Stack Developer · AI/ML Enthusiast · Problem Solver
+### Full-Stack Developer · AI/ML · Gen AI  · Problem Solver
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&width=600&lines=Building+things+that+matter.;Full-Stack+Development+%7C+AI%2FML;Turning+ideas+into+working+products.;Always+learning.+Always+building.)](https://git.io/typing-svg)
 
